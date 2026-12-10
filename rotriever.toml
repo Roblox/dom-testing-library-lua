@@ -1,6 +1,7 @@
 [package]
 name = "DomTestingLibrary"
 version = "8.16.2"
+repository = "https://github.com/Roblox/dom-testing-library-lua-internal"
 authors = [
     "Ignacio Falk <flakolefluk@gmail.com>",
     "Allan Jeremy <dev@allanjeremy.com>",
